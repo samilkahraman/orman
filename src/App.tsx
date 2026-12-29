@@ -106,7 +106,7 @@ export function App() {
   return (
     <div className="app" data-view={view} data-open={tree ? "" : undefined}>
       <header className="bar">
-        <a className="logo" href="https://ahsaplar.com/"><img src="/logo.webp" alt="Ahşaplar.com" width="802" height="221" /></a>
+        <a className="logo" href="https://ahsaplar.com/"><img src="/logo.webp" alt="Ahşaplar" width="801" height="223" /></a>
         <nav aria-label="Görünüm">
           {!no3d && <button aria-current={view === "forest" ? "page" : undefined} onClick={() => view === "list" && leave("")}>Orman</button>}
           <button aria-current={view === "list" ? "page" : undefined} onClick={() => view === "forest" && leave("#yorumlar")}>Yorumlar</button>
