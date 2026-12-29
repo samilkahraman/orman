@@ -1,0 +1,965 @@
+[
+ {
+  "id": "1bm6ahu",
+  "name": "Alper Y.",
+  "city": "İzmir",
+  "org": "OGEM",
+  "date": "2021-01-03",
+  "comment": "1000₺ üstü alışverişe fidan dikimi kampanyası",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/86ac10fb-a8c6-4dbb-8d0a-9b5409a9abbf"
+ },
+ {
+  "id": "1cww9wt",
+  "name": "Melis Ö.",
+  "city": "İstanbul",
+  "org": "OGEM",
+  "date": "2021-01-03",
+  "comment": "Sorunsuz ve hasarsız bir şekilde teslim aldım. Ekstra zımpara istemiştim, çok güzel bir şekilde yapılmıştı. Üzerine verniği kendim attım ve 4 ayakla birlikte şahane bir çalışma masasına dönüştü. :) Çok teşekkür ederim.",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/726d3694-30df-4800-b97b-b2e00e226762"
+ },
+ {
+  "id": "1g9eyp7",
+  "name": "Deniz Ö.",
+  "city": "Ankara",
+  "org": "OGEM",
+  "date": "2021-01-03",
+  "comment": "1000₺ üstü alışverişe fidan dikimi kampanyası",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/5e0cebcd-bb6b-465c-90d8-3c86403536bf"
+ },
+ {
+  "id": "nad2sn",
+  "name": "Dila Ç.",
+  "city": "İstanbul",
+  "org": "OGEM",
+  "date": "2021-01-03",
+  "comment": "1000₺ üstü alışverişe fidan dikimi kampanyası",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/2a101576-50a7-452c-a83c-d2169bd0284b"
+ },
+ {
+  "id": "16v569a",
+  "name": "Niyazi B.",
+  "city": "Bursa",
+  "org": "OGEM",
+  "date": "2021-01-04",
+  "comment": "1000₺ üstü alışverişe fidan dikimi kampanyası",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/b961d517-c451-449c-b355-8a06e0420218"
+ },
+ {
+  "id": "10h4zus",
+  "name": "Beyzanur B.",
+  "city": "İstanbul",
+  "org": "TEMA",
+  "date": "2021-01-12",
+  "comment": "1000₺ üstü alışverişe fidan dikimi kampanyası",
+  "url": "https://cdn-tema.mncdn.com/Uploads/Certificate/157018fc-033d-4dbf-9dfc-9aeecf32d892.pdf"
+ },
+ {
+  "id": "160wrvt",
+  "name": "Yılmaz A.",
+  "city": "Tekirdağ",
+  "org": "OGEM",
+  "date": "2021-01-12",
+  "comment": "1000₺ üstü alışverişe fidan dikimi kampanyası",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/8bea01e1-7942-43da-8cfe-205b7081f57e"
+ },
+ {
+  "id": "17t6w6i",
+  "name": "Melike K.",
+  "city": "İstanbul",
+  "org": "TEMA",
+  "date": "2021-01-12",
+  "comment": "1000₺ üstü alışverişe fidan dikimi kampanyası",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/47e4b76f-ee69-4324-8304-56ee66d2d139"
+ },
+ {
+  "id": "1gii2ms",
+  "name": "Tuncay E.",
+  "city": "Muğla",
+  "org": "TEMA",
+  "date": "2021-01-12",
+  "comment": "1000₺ üstü alışverişe fidan dikimi kampanyası",
+  "url": "https://cdn-tema.mncdn.com/Uploads/Certificate/81efa18b-f458-4787-8394-1137bb249ed3.pdf"
+ },
+ {
+  "id": "1hdmisy",
+  "name": "Uzay Görkem Y.",
+  "city": "İstanbul",
+  "org": "OGEM",
+  "date": "2021-01-12",
+  "comment": "1000₺ üstü alışverişe fidan dikimi kampanyası",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/9f4bb869-3441-400f-aa13-82cba319c0d2"
+ },
+ {
+  "id": "1uc7awr",
+  "name": "Bilal A.",
+  "city": "Ankara",
+  "org": "OGEM",
+  "date": "2021-01-12",
+  "comment": "1000₺ üstü alışverişe fidan dikimi kampanyası",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/dd2fc1a5-6415-496b-a692-2ed8e50b1028"
+ },
+ {
+  "id": "1vs0ryk",
+  "name": "Vanta E.",
+  "city": "Ankara",
+  "org": "OGEM",
+  "date": "2021-01-12",
+  "comment": "1000₺ üstü alışverişe fidan dikimi kampanyası",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/60ee6dc8-82a4-4275-b16f-ca005d175061"
+ },
+ {
+  "id": "30b69t",
+  "name": "Deniz T.",
+  "city": "Aydın",
+  "org": "OGEM",
+  "date": "2021-01-12",
+  "comment": "1000₺ üstü alışverişe fidan dikimi kampanyası",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/aeafc93e-e03c-4e60-9919-27a12af221d7"
+ },
+ {
+  "id": "8e0n5f",
+  "name": "Amr M.",
+  "city": "İstanbul",
+  "org": "OGEM",
+  "date": "2021-01-12",
+  "comment": "1000₺ üstü alışverişe fidan dikimi kampanyası",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/fe8b42eb-4aad-4ab2-a5a9-bd2c4c0d995a"
+ },
+ {
+  "id": "gwuuqc",
+  "name": "Atilla K.",
+  "city": "İzmir",
+  "org": "OGEM",
+  "date": "2021-01-12",
+  "comment": "1000₺ üstü alışverişe fidan dikimi kampanyası",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/4a75fb41-f5b3-430d-bc55-15cd62cdd1e0"
+ },
+ {
+  "id": "kfxv8k",
+  "name": "Özgür G.",
+  "city": "Tekirdağ",
+  "org": "TEMA",
+  "date": "2021-01-12",
+  "comment": "1000₺ üstü alışverişe fidan dikimi kampanyası",
+  "url": "https://cdn-tema.mncdn.com/Uploads/Certificate/0632fe64-fa40-4600-b4b5-9cb2d96820bc.pdf"
+ },
+ {
+  "id": "n7369b",
+  "name": "Ayhan B.",
+  "city": "İzmir",
+  "org": "OGEM",
+  "date": "2021-01-12",
+  "comment": "1000₺ üstü alışverişe fidan dikimi kampanyası",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/b668e9a7-7503-4dd8-b588-c35f4ef34cda"
+ },
+ {
+  "id": "omr0zy",
+  "name": "Hasan S.",
+  "city": "Ankara",
+  "org": "OGEM",
+  "date": "2021-01-12",
+  "comment": "1000₺ üstü alışverişe fidan dikimi kampanyası",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/f8203e31-0ff4-45fd-9ae0-05e69cb07140"
+ },
+ {
+  "id": "rrnghm",
+  "name": "Sebnem B.",
+  "city": "Sakarya",
+  "org": "TEMA",
+  "date": "2021-01-12",
+  "comment": "1000₺ üstü alışverişe fidan dikimi kampanyası",
+  "url": "https://cdn-tema.mncdn.com/Uploads/Certificate/30d04a7c-2b01-4e6a-8668-3f74718b4c4f.pdf"
+ },
+ {
+  "id": "v6p03e",
+  "name": "Sevda Ç.",
+  "city": "Ankara",
+  "org": "TEMA",
+  "date": "2021-01-12",
+  "comment": "1000₺ üstü alışverişe fidan dikimi kampanyası",
+  "url": "https://cdn-tema.mncdn.com/Uploads/Certificate/c0064187-8db9-4202-8f86-352fb3819f4c.pdf"
+ },
+ {
+  "id": "1lk9ek0",
+  "name": "Alpagut D.",
+  "city": "İstanbul",
+  "org": "TEMA",
+  "date": "2021-01-20",
+  "comment": "1000₺ üstü alışverişe fidan dikimi kampanyası",
+  "url": "https://cdn-tema.mncdn.com/Uploads/Certificate/9b4ca5f0-f646-4117-a5c5-f69b062be696.pdf"
+ },
+ {
+  "id": "5huihe",
+  "name": "Ekin İ.",
+  "city": "Muğla",
+  "org": "TEMA",
+  "date": "2021-01-20",
+  "comment": "1000₺ üstü alışverişe fidan dikimi kampanyası",
+  "url": "https://cdn-tema.mncdn.com/Uploads/Certificate/04f07f2b-3850-4e32-b720-1ba2f8862e4a.pdf"
+ },
+ {
+  "id": "q8rqyw",
+  "name": "Seyma Merve K.",
+  "city": "İstanbul",
+  "org": "TEMA",
+  "date": "2021-01-20",
+  "comment": "Çalışma masası yapmak için bu ürünü satın aldım. Malzemenin kalitesi kesinlikle 1. sınıf. Kararsız olanlar için mutlaka şirketle iletişime geçmelerini tavsiye ediyorum, aklınızda olan her soruyu hızlı bir şekilde cevaplıyorlar.",
+  "url": "https://cdn-tema.mncdn.com/Uploads/Certificate/a005d395-6bbc-4dc2-8033-08df81422cab.pdf"
+ },
+ {
+  "id": "1tviwm1",
+  "name": "Teoman Ö.",
+  "city": "Balıkesir",
+  "org": "OGEM",
+  "date": "2021-02-01",
+  "comment": "İlk alışverişe fidan kampanyası. (Şubat)",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/ad8caf48-d666-440e-aea6-0795f8c399cf"
+ },
+ {
+  "id": "1yd33m7",
+  "name": "Mete Y.",
+  "city": "İstanbul",
+  "org": "OGEM",
+  "date": "2021-02-01",
+  "comment": "İlk alışverişe fidan kampanyası. (Şubat)",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/bea9c462-4761-4fcd-952e-847638aa0d56"
+ },
+ {
+  "id": "nfuvku",
+  "name": "Hizir U.",
+  "city": "İstanbul",
+  "org": "OGEM",
+  "date": "2021-02-02",
+  "comment": "İlk alışverişe fidan kampanyası. (Şubat)",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/7d2a536a-4b48-489d-8cd2-7e1915b3ae2d"
+ },
+ {
+  "id": "1ca37f6",
+  "name": "Onur B.",
+  "city": "İstanbul",
+  "org": "OGEM",
+  "date": "2021-02-03",
+  "comment": "İlk alışverişe fidan kampanyası. (Şubat)",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/8537060d-2609-4468-8e0b-5c68007baf65"
+ },
+ {
+  "id": "1jiu2wv",
+  "name": "Bekir S.",
+  "city": "İstanbul",
+  "org": "OGEM",
+  "date": "2021-02-03",
+  "comment": "İlk alışverişe fidan kampanyası. (Şubat)",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/7db12c4e-b82b-4a22-8a98-ab24e246811d"
+ },
+ {
+  "id": "2utkoc",
+  "name": "Serhan A.",
+  "city": "İzmir",
+  "org": "OGEM",
+  "date": "2021-02-03",
+  "comment": "İlk alışverişe fidan kampanyası. (Şubat)",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/c32d897c-4cd5-4260-a8d0-84c9e3a88c3a"
+ },
+ {
+  "id": "n19okg",
+  "name": "Abdulkerim U.",
+  "city": "Konya",
+  "org": "OGEM",
+  "date": "2021-02-04",
+  "comment": "İlk alışverişe fidan kampanyası. (Şubat)",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/ba3cd40c-098a-4adb-9956-92a196ce492a"
+ },
+ {
+  "id": "1c5gww4",
+  "name": "Faruk Yagızhan M.",
+  "city": "Ankara",
+  "org": "OGEM",
+  "date": "2021-02-05",
+  "comment": "İlk alışverişe fidan kampanyası. (Şubat)",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/b5ec5822-3907-49ea-b518-75ff557baab3"
+ },
+ {
+  "id": "162qmr2",
+  "name": "Nihat Ç.",
+  "city": "İstanbul",
+  "org": "OGEM",
+  "date": "2021-02-06",
+  "comment": "2000₺ üstü alışverişe fidan dikimi kampanyası. (Şubat 2021)",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/a7978a29-de52-4adf-8284-bbc607e2ebc8"
+ },
+ {
+  "id": "1gvt2b3",
+  "name": "Tamer K.",
+  "city": "İstanbul",
+  "org": "OGEM",
+  "date": "2021-02-06",
+  "comment": "İlk alışverişe fidan kampanyası. (Şubat)",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/9666aff5-626b-43a0-9545-5b774f44be4e"
+ },
+ {
+  "id": "12ubwr2",
+  "name": "Sevim Bircek C.",
+  "city": "Muğla",
+  "org": "OGEM",
+  "date": "2021-02-07",
+  "comment": "İlk alışverişe fidan kampanyası. (Şubat)",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/2cb75af9-837e-456c-ae4e-f8b721abd38a"
+ },
+ {
+  "id": "k0ncip",
+  "name": "Serdar Ö.",
+  "city": "İstanbul",
+  "org": "OGEM",
+  "date": "2021-02-08",
+  "comment": "İlk alışverişe fidan kampanyası. (Şubat)",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/449653a2-d271-487e-82a5-fd9565b9cac4"
+ },
+ {
+  "id": "dr9fs0",
+  "name": "Erdem T.",
+  "city": "Bursa",
+  "org": "OGEM",
+  "date": "2021-02-09",
+  "comment": "İlk alışverişe fidan kampanyası. (Şubat)",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/c84b9337-08ea-4322-97e3-b9a093170a8e"
+ },
+ {
+  "id": "j4wu29",
+  "name": "Orçan U.",
+  "city": "İstanbul",
+  "org": "OGEM",
+  "date": "2021-02-09",
+  "comment": "İlk alışverişe fidan kampanyası. (Şubat)",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/e0fcd501-4c16-422b-bb2d-68b0859c669e"
+ },
+ {
+  "id": "1k1omv6",
+  "name": "Hilal Akay Ç.",
+  "city": "İstanbul",
+  "org": "OGEM",
+  "date": "2021-02-10",
+  "comment": "İlk alışverişe fidan kampanyası. (Şubat)",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/7d8a6837-7e6a-47f4-be74-3a6af3f94391"
+ },
+ {
+  "id": "tpqtt5",
+  "name": "Ihsan E.",
+  "city": "Antalya",
+  "org": "OGEM",
+  "date": "2021-02-10",
+  "comment": "İlk alışverişe fidan kampanyası. (Şubat)",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/58235aac-39cb-4631-bb9e-4a4019a795b5"
+ },
+ {
+  "id": "1cbhnyk",
+  "name": "Cemal A.",
+  "city": "İstanbul",
+  "org": "OGEM",
+  "date": "2021-02-11",
+  "comment": "Ürünlerinizden ve teslimatınızdan çok memnunum.Şimdilik numune aşamasindayim inşallah seri imalat aşamasında daha yüklü siparişlerde beraber çalışmak umudu ile hoşçakalın.",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/095ea7bc-ca2b-4c5a-bacb-fc0a57b5a0c6"
+ },
+ {
+  "id": "1wdn630",
+  "name": "Fatıh Ö.",
+  "city": "İstanbul",
+  "org": "OGEM",
+  "date": "2021-02-11",
+  "comment": "İlk alışverişe fidan kampanyası. (Şubat)",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/818b34b0-9f70-4338-86b4-8a34a910842e"
+ },
+ {
+  "id": "el1r0g",
+  "name": "Gizem A.",
+  "city": "Ankara",
+  "org": "OGEM",
+  "date": "2021-02-11",
+  "comment": "İlk alışverişe fidan kampanyası. (Şubat)",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/bb8c8fb8-469c-45eb-9064-7e8668c5c3dd"
+ },
+ {
+  "id": "huwy1g",
+  "name": "Günes S.",
+  "city": "İstanbul",
+  "org": "OGEM",
+  "date": "2021-02-11",
+  "comment": "İlk alışverişe fidan kampanyası. (Şubat)",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/8ed530df-a862-4b89-b9fb-ad5b32e2020b"
+ },
+ {
+  "id": "1kklq69",
+  "name": "Ceyhun Ç.",
+  "city": "Diyarbakır",
+  "org": "OGEM",
+  "date": "2021-02-12",
+  "comment": "İlk alışverişe fidan kampanyası. (Şubat)",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/38e97284-9fc2-4d66-b01c-78ace5b36ea1"
+ },
+ {
+  "id": "db5xn8",
+  "name": "Sinecan Ö.",
+  "city": "İstanbul",
+  "org": "OGEM",
+  "date": "2021-02-12",
+  "comment": "İlk alışverişe fidan kampanyası. (Şubat)",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/bf50d753-e535-47cc-8b6d-84d66c253c63"
+ },
+ {
+  "id": "mamzip",
+  "name": "Mete D.",
+  "city": "İstanbul",
+  "org": "OGEM",
+  "date": "2021-02-13",
+  "comment": "İlk alışverişe fidan kampanyası. (Şubat)",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/25bf669d-f2c4-408c-8e62-9ec192224155"
+ },
+ {
+  "id": "rxxo8j",
+  "name": "Akif H.",
+  "city": "",
+  "org": "OGEM",
+  "date": "2021-02-13",
+  "comment": "İlk alışverişe fidan kampanyası.",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/7e8b1ae8-eeb2-47e5-8c2b-9aa1384de617"
+ },
+ {
+  "id": "7oq71u",
+  "name": "Ayhan B.",
+  "city": "İzmir",
+  "org": "OGEM",
+  "date": "2021-02-14",
+  "comment": "İlk alışverişe fidan kampanyası. (Şubat)",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/5ec9d81b-be98-4b39-b1ac-915e78f277af"
+ },
+ {
+  "id": "k2aymq",
+  "name": "Eylül A.",
+  "city": "İstanbul",
+  "org": "OGEM",
+  "date": "2021-02-14",
+  "comment": "İlk alışverişe fidan kampanyası. (Şubat)",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/d01335fb-ca03-4481-914a-7010c99148b9"
+ },
+ {
+  "id": "1alciqd",
+  "name": "Ayse A.",
+  "city": "Ankara",
+  "org": "OGEM",
+  "date": "2021-02-15",
+  "comment": "İlk alışverişe fidan kampanyası. (Şubat)",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/a9cd7ba0-7415-4cda-b580-5c443c5394ed"
+ },
+ {
+  "id": "a958hs",
+  "name": "Kübra Nur Ü.",
+  "city": "İstanbul",
+  "org": "OGEM",
+  "date": "2021-02-15",
+  "comment": "İlk alışverişe fidan kampanyası. (Şubat)",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/10f8b470-53a5-416f-ae97-7fa97a9664bc"
+ },
+ {
+  "id": "gi1so9",
+  "name": "Hasim S.",
+  "city": "Kocaeli",
+  "org": "OGEM",
+  "date": "2021-02-15",
+  "comment": "İlk alışverişe fidan kampanyası. (Şubat)",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/ea033105-5f88-4d8e-9e01-66a83e354814"
+ },
+ {
+  "id": "p9hkko",
+  "name": "Sevil S.",
+  "city": "Çanakkale",
+  "org": "OGEM",
+  "date": "2021-02-16",
+  "comment": "İlk alışverişe fidan kampanyası. (Şubat)",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/65f7103a-62e5-4932-bc31-803c8ac1501a"
+ },
+ {
+  "id": "tjvsw1",
+  "name": "Tugay S.",
+  "city": "Manisa",
+  "org": "OGEM",
+  "date": "2021-02-16",
+  "comment": "İlk alışverişe fidan kampanyası. (Şubat)",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/8d22bc4e-e1be-4512-82c2-aa9f60e340aa"
+ },
+ {
+  "id": "1kkq2eg",
+  "name": "Orhan Sabri C.",
+  "city": "İstanbul",
+  "org": "OGEM",
+  "date": "2021-02-17",
+  "comment": "İlk alışverişe fidan kampanyası. (Şubat)",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/a9b7f7ab-86ae-47f6-8a07-0ba4e59c4148"
+ },
+ {
+  "id": "scidn",
+  "name": "Rıdvan A.",
+  "city": "İstanbul",
+  "org": "OGEM",
+  "date": "2021-02-17",
+  "comment": "İlk alışverişe fidan kampanyası. (Şubat)",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/020fa9eb-372f-460d-900d-766c52e67974"
+ },
+ {
+  "id": "xpqnqr",
+  "name": "Mustafa S.",
+  "city": "Malatya",
+  "org": "OGEM",
+  "date": "2021-02-17",
+  "comment": "İlk alışverişe fidan kampanyası. (Şubat)",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/fc2296a0-15db-4294-9d0b-50ef1c40ca11"
+ },
+ {
+  "id": "1ci1yqt",
+  "name": "Alper E.",
+  "city": "Çanakkale",
+  "org": "OGEM",
+  "date": "2021-02-18",
+  "comment": "Banyo dolabı için satın aldım, tavsiye ederim iyi paketlenmiş ve kaliteli ürünler satıyorlar. Bir sonraki projem için de burayı tercih edeceğim.",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/9965a493-a597-4a5a-9d7b-469c8e1dc03d"
+ },
+ {
+  "id": "l8vlon",
+  "name": "Sezgin M.",
+  "city": "Tekirdağ",
+  "org": "OGEM",
+  "date": "2021-02-18",
+  "comment": "İlk alışverişe fidan kampanyası. (Şubat)",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/d58e0a18-db8b-4e66-a492-2da2e256eb55"
+ },
+ {
+  "id": "1fmutis",
+  "name": "Fahrettin K.",
+  "city": "İstanbul",
+  "org": "OGEM",
+  "date": "2021-02-20",
+  "comment": "İlk alışverişe fidan kampanyası. (Şubat)",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/81805094-0f1a-4b29-b11c-1db7db3357b5"
+ },
+ {
+  "id": "1h24qjn",
+  "name": "Mehmet Ali Y.",
+  "city": "İzmir",
+  "org": "OGEM",
+  "date": "2021-02-21",
+  "comment": "İlk alışverişe fidan kampanyası. (Şubat)",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/ec4318a1-78d0-4644-afd8-435ff03259a3"
+ },
+ {
+  "id": "c4xzyj",
+  "name": "Duygu Ela E.",
+  "city": "İstanbul",
+  "org": "OGEM",
+  "date": "2021-02-21",
+  "comment": "İlk alışverişe fidan kampanyası. (Şubat)",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/b08c2eaa-aed0-467f-b076-bc65dddf2890"
+ },
+ {
+  "id": "igf5jg",
+  "name": "Tayfun T.",
+  "city": "İstanbul",
+  "org": "OGEM",
+  "date": "2021-02-21",
+  "comment": "İlk alışverişe fidan kampanyası. (Şubat)",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/1ab2b8d6-fef9-453a-8f9d-e64b6c23aa7d"
+ },
+ {
+  "id": "1fhbs23",
+  "name": "Serdar Ö.",
+  "city": "İstanbul",
+  "org": "OGEM",
+  "date": "2021-02-22",
+  "comment": "İlk alışverişe fidan kampanyası. (Şubat)",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/95036167-0888-48c2-823f-fd2cdb9929ea"
+ },
+ {
+  "id": "11an51w",
+  "name": "Arzu T.",
+  "city": "Tekirdağ",
+  "org": "OGEM",
+  "date": "2021-02-23",
+  "comment": "İlk alışverişe fidan kampanyası. (Şubat)",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/1d0a377c-8039-4bcc-a900-07ee1abfa5cd"
+ },
+ {
+  "id": "1nhfxom",
+  "name": "Mustafa Soner K.",
+  "city": "İstanbul",
+  "org": "OGEM",
+  "date": "2021-02-23",
+  "comment": "İlk alışverişe fidan kampanyası. (Şubat)",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/5b9ef1e0-9165-4b0e-924e-fcc3f1c9152e"
+ },
+ {
+  "id": "zvoque",
+  "name": "Cem S.",
+  "city": "İstanbul",
+  "org": "OGEM",
+  "date": "2021-02-23",
+  "comment": "İlk alışverişe fidan kampanyası. (Şubat)",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/705eaafb-f338-4780-a87e-fa725d233ee4"
+ },
+ {
+  "id": "14rv55b",
+  "name": "Mehmet Ç.",
+  "city": "İstanbul",
+  "org": "OGEM",
+  "date": "2021-02-24",
+  "comment": "İlk alışverişe fidan kampanyası. (Şubat)",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/ca39f64b-015f-40cc-b803-5ab04ee0138d"
+ },
+ {
+  "id": "qilszc",
+  "name": "Aysenur Y.",
+  "city": "Çanakkale",
+  "org": "OGEM",
+  "date": "2021-02-24",
+  "comment": "İlk alışverişe fidan kampanyası. (Şubat)",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/94defc0f-11fc-4e39-a719-a3ad94777574"
+ },
+ {
+  "id": "1yiscjp",
+  "name": "Oğuz U.",
+  "city": "İstanbul",
+  "org": "OGEM",
+  "date": "2021-02-25",
+  "comment": "İlk alışverişe fidan kampanyası. (Şubat)",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/ef4b9f8d-656b-46d0-8976-31243a9c96f5"
+ },
+ {
+  "id": "9rpokw",
+  "name": "Metin A.",
+  "city": "İstanbul",
+  "org": "OGEM",
+  "date": "2021-02-25",
+  "comment": "İlk alışverişe fidan kampanyası. (Şubat)",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/1ea077c9-5878-4de8-85fd-240f782b586c"
+ },
+ {
+  "id": "1c9xub4",
+  "name": "Cihan I.",
+  "city": "Muğla",
+  "org": "OGEM",
+  "date": "2021-02-27",
+  "comment": "İlk alışverişe fidan kampanyası. (Şubat)",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/1254701c-89c8-4436-aa22-f97654ed785d"
+ },
+ {
+  "id": "fx5ptx",
+  "name": "Anil G.",
+  "city": "Muğla",
+  "org": "OGEM",
+  "date": "2021-02-27",
+  "comment": "İlk alışverişe fidan kampanyası. (Şubat)",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/c5fb4212-c1d9-491c-b6ab-0231064f5eb7"
+ },
+ {
+  "id": "16nyftj",
+  "name": "Devrim A.",
+  "city": "İstanbul",
+  "org": "OGEM",
+  "date": "2021-02-28",
+  "comment": "İlk alışverişe fidan kampanyası.",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/9cebc967-a7ba-48f7-ad29-18b863b3e3d4"
+ },
+ {
+  "id": "1n3whgd",
+  "name": "Bülent B.",
+  "city": "İstanbul",
+  "org": "OGEM",
+  "date": "2021-02-28",
+  "comment": "İlk alışverişe fidan kampanyası. (Şubat)",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/9d099de7-dd11-469e-8cc5-58e944463362"
+ },
+ {
+  "id": "1luwvzs",
+  "name": "Güçlen A.",
+  "city": "Muğla",
+  "org": "OGEM",
+  "date": "2021-03-06",
+  "comment": "Almış olduğum 2 panel içinde bu hizmeti satın aldım, köşelerin sivri ve keskinliğinin yuvarlaştırılması ile masa ve sehpa için çok daha güvenli ve güzel hale geldi. Teşekkürler.",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/27914cde-7f9b-479d-9885-c560515cdad8"
+ },
+ {
+  "id": "vtbk2f",
+  "name": "Özlem K.",
+  "city": "Ankara",
+  "org": "OGEM",
+  "date": "2021-03-08",
+  "comment": "İlk alışverişe fidan kampanyası. (Şubat)",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/ef4377fb-370a-4b2b-8d20-0bd635044cf9"
+ },
+ {
+  "id": "14005fb",
+  "name": "Hazal A.",
+  "city": "Erzurum",
+  "org": "OGEM",
+  "date": "2021-03-09",
+  "comment": "Üürünler %95 istediğim kalitede , teşekkür ederim Ahşaplar.com",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/664cda50-341f-473a-869d-7e0c94317bad"
+ },
+ {
+  "id": "14l07ef",
+  "name": "Belma D.",
+  "city": "Muğla",
+  "org": "OGEM",
+  "date": "2021-03-09",
+  "comment": "Sorunsuz , temiz , hızlı bir alışveriş oldu. Ürün de hiçbir sıkıntı yok. Tavsiye ediyorum.",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/212639fd-bb97-42c7-a107-2a25862e6743"
+ },
+ {
+  "id": "1muvgc6",
+  "name": "Alper D.",
+  "city": "Giresun",
+  "org": "OGEM",
+  "date": "2021-03-10",
+  "comment": "Ürünü çalışma masası için aldım keşke 10 cm daha geniş alsaydım ama bu şekilde de güzel oldu 1 sınıf harika bir ürün. Kısa zamanda kargolandı herkese tavsiye ederim.",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/1f9387d4-23e8-4fba-99c4-9312a1ddbdb1"
+ },
+ {
+  "id": "tky5fj",
+  "name": "Seraceddin A.",
+  "city": "Balıkesir",
+  "org": "OGEM",
+  "date": "2021-03-10",
+  "comment": "Pah istedim zımpara kırığı olarak geldi. İş emri ya dikkatli verilmedi, yada çalışan uydurdu. Arkası gelecek siparişleri vermek için kafamda soru işareti oluştu.",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/287f6360-141f-4245-8244-6e2504804004"
+ },
+ {
+  "id": "1jt9odv",
+  "name": "Hakan G.",
+  "city": "Antalya",
+  "org": "OGEM",
+  "date": "2021-03-12",
+  "comment": "İstediğim ölçülerde sorunsuz teslim aldım, çok güzel bir ürün teşekkür ederim.",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/fc0f743c-51fe-44d3-b8d0-6f66fbda1122"
+ },
+ {
+  "id": "ky5q83",
+  "name": "Deniz S.",
+  "city": "İstanbul",
+  "org": "OGEM",
+  "date": "2021-03-17",
+  "comment": "Çalışma masası ihtiyacım vardı. İnternetten uzun aramalar sonucu mdf/ sunta malzemelerden yapılan masalara gereksiz yere para vermek yerine, ahsaplar.com üzerinden masa tablası siparişi verdim ve masa ayaklarını da ayrıca aldım.Siparişimi verdikten 2 gün sonra ürün elime ulaştı. Ürün tam da beklediğim gibi geldi.",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/ddd99926-1cf0-4e41-a792-6c9853cff0a7"
+ },
+ {
+  "id": "127g88s",
+  "name": "Çıgdem Ç.",
+  "city": "Bilecik",
+  "org": "OGEM",
+  "date": "2021-03-23",
+  "comment": "İlk alışverişe fidan kampanyası. (Şubat)",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/ef393271-1506-480c-a2be-47809e9b0c26"
+ },
+ {
+  "id": "o6a0j9",
+  "name": "Yusuf S.",
+  "city": "İzmir",
+  "org": "OGEM",
+  "date": "2021-03-31",
+  "comment": "Kaliteli ürün, tam ölçüsünde kaliteli kesim, zamanında teslim ve mükemmel ambalaj, sorunsuz olarak elime ulaştı,\nteşekkürler",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/056fe9dc-99de-48bd-8cec-4f5a479f7033"
+ },
+ {
+  "id": "vdxno4",
+  "name": "Suat B.",
+  "city": "Balıkesir",
+  "org": "OGEM",
+  "date": "2021-04-01",
+  "comment": "Ürününüzden memnun kaldım. Ağaç dikme işi için sizi kutluyorum. Çok kutsal bir davranış.",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/ecceb76c-22fc-4a38-a45e-07882a234148"
+ },
+ {
+  "id": "qtfxmf",
+  "name": "Mustafa Furkan K.",
+  "city": "İzmir",
+  "org": "OGEM",
+  "date": "2021-04-02",
+  "comment": "Şahane kalitede silinmiş kayın kereste ürünü.",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/13f442ae-60cc-417c-88a2-67bf1ac5d12c"
+ },
+ {
+  "id": "1qq05c3",
+  "name": "Svetlana Ç.",
+  "city": "Kırklareli",
+  "org": "OGEM",
+  "date": "2021-04-09",
+  "comment": "Merhaba. Sitenizde yorum yazacağım yeri bulamadım malesef. Ama içten size çok teşekkür etmek istiyorum. Hic beklemedim hızla kargo gönderdiniz, (2.nci gun elime ulaştı  Lüleburgaz)aldim ürünler (oymalı ayaklar )çok kaliteli ve temiz işlenmiş, ellerinize sağlık. Ayrıca Web siteniz için teşekkür etmek istiyorum. Bir çok ürün olmasından, hem ahsap hem ahsap işleme yardımcı malzemeleri, boyalar, fırçalar vs. ayne yerde olmasına bizimler için çok rahat oluyor, ve her ürün ilgili bilgi ve cok detaylı işleme eğitimi veriyorsunuz için çok teşekkür ediyorum. Cok faydalı gördüm. Hic bir site de böyle bir şey  görmedim. Helal olsun size.Artık benim favorim siniz :)) bundan sonra sizinleyim. Hayırlı işler dilerim.",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/986fc895-2a1a-46ea-a536-d45bba647e2c"
+ },
+ {
+  "id": "1k1djuh",
+  "name": "Hayrettin T.",
+  "city": "Kocaeli",
+  "org": "OGEM",
+  "date": "2021-04-21",
+  "comment": "Ürün kalitesi memnun edici.şirket iletişimi iyi.sorun yaşamadım.tavsiye ederim.",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/e6114006-4644-44a8-83b6-b23cb98dc6ff"
+ },
+ {
+  "id": "v3xsd5",
+  "name": "Ediz E.",
+  "city": "İstanbul",
+  "org": "OGEM",
+  "date": "2021-04-29",
+  "comment": "Hobi işlerim için aldığım üründeb çok memnunum. Teşekkür ederim",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/3b6005dc-2e00-4041-856c-6cfbec77f15c"
+ },
+ {
+  "id": "oho2as",
+  "name": "Ediz E.",
+  "city": "İstanbul",
+  "org": "OGEM",
+  "date": "2021-05-07",
+  "comment": "Hobi amaçlı işlerde kullanmak için 4mm kalınlıkta aldım. Kaliteli, istenilen ölçüde kesilmiş ve zımparası yapılmış olarak çok iyi ambalajlanmış şekilde 2 gün de teslim aldım. Teşekkür ederim.",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/2d6f8bf3-c21c-4b61-b234-39a941c16de8"
+ },
+ {
+  "id": "u9l918",
+  "name": "Ediz E.",
+  "city": "İstanbul",
+  "org": "OGEM",
+  "date": "2021-05-07",
+  "comment": "Hobi amaçlı ürün çalışmalarım için 6mm aldım. Kaliteli ürünü, istediğim ölçüde kesiimi ve kullanıma hazır zımparası ile 2 günde teslim aldım.Teşekkür ederim.",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/84de360f-e44a-4c8f-97f7-53fd7db48852"
+ },
+ {
+  "id": "1ll4z2w",
+  "name": "Selçuk B.",
+  "city": "Kocaeli",
+  "org": "OGEM",
+  "date": "2021-05-22",
+  "comment": "Ürün geri bildirimi.",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/fc453e7b-401c-4c04-8fae-6ee19cb69acb"
+ },
+ {
+  "id": "1rz5hv8",
+  "name": "Hatice B.",
+  "city": "Kocaeli",
+  "org": "OGEM",
+  "date": "2021-05-22",
+  "comment": "Ürün geri bildirimi.",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/8011050b-0acd-4e39-bf81-9f51a46e14e0"
+ },
+ {
+  "id": "idtsns",
+  "name": "Murat Ö.",
+  "city": "Muğla",
+  "org": "OGEM",
+  "date": "2021-05-22",
+  "comment": "Kaliteli sağlam ürün resimde ne görüyorsanız ham yada seçtiğiniz özellikte geliyor Firma ilgili gönül rahatlığıyla alışveriş yapabilirsiniz.",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/1ee723df-8295-43ff-a6ef-24ae2997f5ae"
+ },
+ {
+  "id": "10gzkfx",
+  "name": "Mehmet S.",
+  "city": "Eskişehir",
+  "org": "OGEM",
+  "date": "2021-06-01",
+  "comment": "Çalışma masası yapmak için sipariş verdim. Açıklamalarda belirttikleri özelliklerde dört dörtlük bir ürünü oldukça özenli hazırlayıp yolladılar. Sorunsuz ve hızlı bir alışveriş oldu. Firmaya teşekkürler.",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/f03556a4-eddb-4d36-8f2f-9a281418f340"
+ },
+ {
+  "id": "ss6c6a",
+  "name": "Latif Ö.",
+  "city": "Elazığ",
+  "org": "OGEM",
+  "date": "2021-07-04",
+  "comment": "Çok ilgili ve güvenilir bir firma. Bir tabaka aldım. Verdiğim ölçülere göre güzelce kesip zımpara yapıp göndermişler. Kargo firması hakkında aynı şeyi söyleyemeyeceğim. Teşekkür ediyorum.",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/a0248734-0415-49d0-8b9f-610ea555e679"
+ },
+ {
+  "id": "1ypqqkl",
+  "name": "Selçuk P.",
+  "city": "İstanbul",
+  "org": "OGEM",
+  "date": "2021-07-14",
+  "comment": "Kapı yapımı için aldım. Bazı parçaları istediğim ölçüden 2-3 milimetre fazla kesildi ama yine de memnunum.",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/d82ff752-59b8-4661-8235-74f7d5bea405"
+ },
+ {
+  "id": "8d2qcp",
+  "name": "Ismail Iren S.",
+  "city": "Ankara",
+  "org": "OGEM",
+  "date": "2021-07-14",
+  "comment": "Bayram Öncesi Ağaçlandırma Kampanyası",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/14f799e2-dfa3-417c-a71c-7c48b8705c4f"
+ },
+ {
+  "id": "19ltw0j",
+  "name": "Semih K.",
+  "city": "İstanbul",
+  "org": "OGEM",
+  "date": "2021-10-15",
+  "comment": "Basit malzemelerden üretilmiş bir çalışma masam bulunmakta idi, bu muhteşem ürün ile masamın tablasını değiştirdim şuan hem çok sağlam hem de çok şık bir masaya sahibim. Ürünün sipariş süreci, sipariş sonrasında bilgilendirmeler, kargo bildirimi vs. tamamında çok ilgililer. Her sorduğunuz soruya cevap veriyorlar.",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/a4af9b3a-fc95-4503-8329-ec181d0aa0cf"
+ },
+ {
+  "id": "fna5yl",
+  "name": "Cemil S.",
+  "city": "Bursa",
+  "org": "OGEM",
+  "date": "2021-10-16",
+  "comment": "Uzun bir araştırmadan sonra doğru firmayı bulduğum için mutluyum. Teşekkürler.",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/c767ea91-33f3-4447-9af3-4badd329f72a"
+ },
+ {
+  "id": "18z7zas",
+  "name": "Mahsun A.",
+  "city": "İstanbul",
+  "org": "TEMA",
+  "date": "2021-10-18",
+  "comment": "İlk alışverişe fidan kampanyası.",
+  "url": "https://cdn-tema.mncdn.com/Uploads/Certificate/d1a4a341-51e5-414b-b33b-e05ccbf305aa.pdf"
+ },
+ {
+  "id": "1is1019",
+  "name": "Göksah D.",
+  "city": "İzmir",
+  "org": "TEMA",
+  "date": "2021-10-18",
+  "comment": "1000₺ üstü alışverişe fidan dikimi kampanyası",
+  "url": "https://cdn-tema.mncdn.com/Uploads/Certificate/92edc3ed-ab95-42eb-9f79-a87ecb416738.pdf"
+ },
+ {
+  "id": "frw8hr",
+  "name": "Aydın O.",
+  "city": "İstanbul",
+  "org": "OGEM",
+  "date": "2021-12-22",
+  "comment": "Gelen mal çok kaliteli . İstenen kesim ölçüler tam olarak kesilmiş . Teslimat hızlı ve kaliteli . Teşekkür ederim .",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/72f31942-bcca-4bb7-ac35-c2528ed8d24b"
+ },
+ {
+  "id": "k6pehq",
+  "name": "Ediz E.",
+  "city": "İstanbul",
+  "org": "OGEM",
+  "date": "2021-12-22",
+  "comment": "Bu sefer aldığım 6,5mm levha da özenle hazırlanmış iyi kalitede bir malzeme. Teşekkür ederim.",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/e7673087-34ab-447e-a40b-1008991a125c"
+ },
+ {
+  "id": "1aegpf7",
+  "name": "Hızır U.",
+  "city": "İstanbul",
+  "org": "OGEM",
+  "date": "2022-02-20",
+  "comment": "Kesimler ve ürün gayet iyiydi. Kargo paketlemesi de ürüne zarar gelmeyecek şekilde yapılmıştı. Telefonla bilgi vererek laminasyonlu olduğunu, fotoğraftaki gibi görünmeyeceğini belirttiler. İkinci alışverişim; özenli bir firma, sürpriz yok, tavsiye ederim… (Küçük bir eleştiri: Ben bilerek sipariş verdim, detayları okumuştum ama fotoğrafı değiştirmek daha uygun olur.)",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/c46329fc-028c-4159-a539-8d7b1d0b068e"
+ },
+ {
+  "id": "1u892sb",
+  "name": "Tahir U.",
+  "city": "İstanbul",
+  "org": "OGEM",
+  "date": "2022-02-20",
+  "comment": "Ahşap işleri ile uğraşmak için ufak bir atölye yapıyorum. Raflarda, bir nişi kaplamada kullandım. İki değişik boy aldım, 18 mm (raflar) ve 8 mm (niş kaplama). Kesimler tam ölçülerindeydi, zımparası da iyiydi ama 8 mm’de bir yüzeyinde (beklendiği üzere damarlı olması dışında) hafif buruşukluklar vardı, ek bir zımpara gereksinimi oldu. Hızlı gönderim, kargo da iyiydi. Ahsaplar’a teşekkürler. Son günlerde mdf vs gibi ürünlerde stok yok, umarım onlarda gelir.",
+  "url": "https://bagis.ogemvak.org.tr/sertifika/33662b55-3b7a-4568-9472-d66b72dad014"
+ }
+]
