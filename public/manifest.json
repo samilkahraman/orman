@@ -2,7 +2,7 @@
   "short_name": "Orman",
   "name": "Ahşaplar.com Ormanı",
   "lang": "tr",
-  "icons": [{ "src": "/icon.png", "type": "image/png", "sizes": "256x256" }],
+  "icons": [{ "src": "/icon.png", "type": "image/png", "sizes": "256x256" }, { "src": "/icon-512.png", "type": "image/png", "sizes": "512x512" }],
   "start_url": "/",
   "display": "standalone",
   "theme_color": "#f3f0ea",
