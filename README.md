@@ -1,8 +1,25 @@
-# React + Vite
+# Ahşaplar.com Ormanı
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Müşteriler adına OGEM ve TEMA vakıflarına bağışlanan fidanların gezilebilir 3B ormanı. Her ağaç tablodaki bir kayıttır; en eskisi ortada, yeniler dışa doğru dizilir.
 
-Currently, two official plugins are available:
+```bash
+npm install
+npm run dev      # geliştirme
+npm test         # veri testleri
+npm run build    # dist/
+```
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Veri
+
+Ağaçlar açılışta yayınlanmış Google Tablosu'ndan (CSV) okunur; başka tablo için `VITE_SHEET_URL` verin. Tablo 1,5 saniyede gelmezse `src/data/snapshot.json` gösterilir, tablo gelince güncellenir.
+
+- `Status` değeri `Done` olan ve `Donation URL` dolu satırlar görünür.
+- Tarihler ay önce yazılır: `2/20/2022`. `02.08.2021` de 8 Şubat'tır.
+- Soyadı ilk harfe indirilir, sipariş numarası arayüze alınmaz. Tablonun kendisi yine herkese açıktır.
+- Kampanya notları yorum sayılmaz, "Bağış nedeni" olarak görünür.
+
+## Yapı
+
+- `src/data`: tabloyu okuma, arama, tarih
+- `src/forest`: Three.js sahnesi (`engine.ts`), ağaç biçimleri (`models.ts`), yerleşim (`layout.ts`)
+- `src/ui`, `src/App.tsx`: arayüz. Adresler: `#agac=<kimlik>`, `#yorumlar`
